@@ -1,0 +1,6 @@
+{
+  "name": "AI Career Assistant System",
+  "description": "An AI-powered career assistant to analyze resumes, calculate ATS scores, identify skill gaps, and prepare for interviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
